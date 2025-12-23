@@ -7,49 +7,42 @@ A comprehensive resource for understanding and implementing Large Language Model
 ```
 llm-techniques-guide/
 ├── training/           # Model training techniques
-│   ├── theory/        # Theoretical explanations
-│   ├── examples/      # Practical examples
-│   └── code/          # Implementation code
 ├── prompting/         # Prompting strategies
-│   ├── theory/
-│   ├── examples/
-│   └── code/
 ├── optimization/      # Performance optimization
-│   ├── theory/
-│   ├── examples/
-│   └── code/
 ├── architecture/      # Model architectures
-│   ├── theory/
-│   ├── examples/
-│   └── code/
 ├── agents/            # Agent systems and LangGraph
-│   ├── theory/
-│   ├── examples/
-│   └── code/
 ├── rag/               # RAG & Vector Databases
-│   ├── theory/
-│   ├── examples/
-│   └── code/
 ├── security/          # Security & Safety
-│   ├── theory/
-│   ├── examples/
-│   └── code/
 ├── usage-methods/     # LLM Usage Patterns
-│   ├── theory/
-│   ├── examples/
-│   └── code/
-└── deployment/        # Production deployment
-    ├── theory/
-    ├── examples/
-    └── code/
+├── deployment/        # Production deployment
+├── notebooks/         # Interactive Jupyter tutorials
+├── tutorials/         # Step-by-step guides
+├── troubleshooting/   # Common issues and solutions
+├── benchmarks/        # Performance comparisons
+├── diagrams/          # Visual architecture diagrams
+├── README.md          # Main guide overview
+└── QUICK_REFERENCE.md # Quick reference and checklists
 ```
 
-## 🎯 Learning Path
+## 🚀 Getting Started
 
-1. **Start with Theory**: Read the theoretical foundations in each `theory/` folder
-2. **Study Examples**: Review practical examples in `examples/` folders
-3. **Implement Code**: Practice with code implementations in `code/` folders
-4. **Build Projects**: Combine techniques to create complete solutions
+### 1. Choose Your Learning Path
+```
+Beginner → Training → Prompting → Usage Methods → Deployment
+Advanced → Pick specific techniques based on your needs
+Interactive → Start with Jupyter notebooks in /notebooks
+Hands-on → Follow step-by-step tutorials in /tutorials
+```
+
+### 2. Quick Navigation
+- **📚 Theory**: Comprehensive explanations in each section's `theory/` folder
+- **💡 Examples**: Real-world scenarios in `examples/` folders  
+- **💻 Code**: Production-ready implementations in `code/` folders
+- **📓 Notebooks**: Interactive Jupyter tutorials in `/notebooks`
+- **🎯 Tutorials**: Step-by-step guides in `/tutorials`
+- **🔧 Troubleshooting**: Common issues and solutions in `/troubleshooting`
+- **📊 Benchmarks**: Performance comparisons in `/benchmarks`
+- **🎨 Diagrams**: Visual architecture guides in `/diagrams`
 
 ## 📚 Topics Covered
 
